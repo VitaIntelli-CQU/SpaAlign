@@ -1,59 +1,62 @@
 
 
-# Joint Representation Learning for Spatial Alignment of Histology Images and Omics Data
+# Unified Representation Learning for Spatial Multi-omics
 
 This repository includes scripts and Jupyter notebooks for SpaAlign, which are necessary to reproduce the benchmarking results presented in the paper. Each notebook contains the corresponding experimental data, and all results can be regenerated using the provided scripts for the different methods. For more details, refer to the original repository: [SpaAlign tutorial](https://github.com/Yhaokaf/SpaAlign/tree/master/tutorial)
 
 ![SpaAlign](/SpaAlign.png)
 
-## Requirements
+**Table of Contents**
 
-python>=3.8.0
+* [Datasets](#Datasets)
+* [Installation](#Installation)
+* [Tutorials](#Tutorials)
 
-torchvision==0.19.1
-scikit-misc
+## Datasets
 
-h5py==3.11.0
 
-importlib_metadata==8.5.0
+We provide easy access to the used datasets in the [Zenodo](https://zenodo.org/records/15138665).
 
-importlib_resources==6.4.5
 
-ipykernel==6.29.5
 
-matplotlib==3.7.5
+## Installation
 
-matplotlib-inline==0.1.7
+To reproduce **SpaAlign**, we suggest first creating a conda environment by:
 
-numpy==1.24.4
+~~~shell
+conda create -n SpaAlign python=3.8
+conda activate SpaAlign
+~~~
 
-opencv-python==4.12.0.88
+Then clone the SpaAlign repository:
 
-pandas==2.0.3
+```shell
+git clone https://github.com/VitaIntelli-CQU/SpaAlign.git
+cd SpaAlign
+```
 
-scanpy==1.9.8
+and then install the required packages below:
 
-scikit-image==0.21.0
+```shell
+pip install -r requirements.txt
+```
 
-scikit-learn==1.3.2
+## Tutorials
 
-scikit-misc==0.2.0
+We provide tutorials for SpaAlign applications.
 
-scipy==1.10.1
+### Tutorial 1: Simulation data
 
-torch==2.4.1
+[simulation.ipynb.](https://github.com/VitaIntelli-CQU/SpaAlign/blob/master/tutorial/Tutorial1_simulation.ipynb)
 
-torchvision==0.19.1
+### Tutorial 2: Human lymph node data
 
-tqdm==4.67.1
+[HLN.ipynb](https://github.com/VitaIntelli-CQU/SpaAlign/blob/master/tutorial/Tutorial2_HLN.ipynb).
 
-ipywidgets==8.1.7
+### Tutorial 3: Mouse Brain data 
 
-widgetsnbextension==4.0.14
+[Mouse_brain.ipynb](https://github.com/VitaIntelli-CQU/SpaAlign/blob/master/tutorial/Tutorial3_Mouse_brain.ipynb).
 
-jupyterlab_widgets==3.0.15
+### Tutorial 4: Human tonsil data
 
-## Data
-
-All the datasets will be available on public websites.
-
+[Tonsil.ipynb](https://github.com/VitaIntelli-CQU/SpaAlign/blob/master/tutorial/Tutorial4_Tonsil.ipynb).
