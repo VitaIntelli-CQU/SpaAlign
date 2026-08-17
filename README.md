@@ -15,7 +15,7 @@ This repository includes scripts and Jupyter notebooks for SpaAlign, which are n
 ## Datasets
 
 
-We provide easy access to the used datasets in the [Zenodo](https://zenodo.org/records/15138665).
+We provide easy access to the used datasets in the [Zenodo](https://zenodo.org/records/20250508).
 
 
 
