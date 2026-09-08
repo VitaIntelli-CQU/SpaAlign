@@ -60,3 +60,20 @@ We provide tutorials for SpaAlign applications.
 ### Tutorial 4: Human tonsil data
 
 [Tonsil.ipynb](https://github.com/VitaIntelli-CQU/SpaAlign/blob/master/tutorial/Tutorial4_Tonsil.ipynb).
+
+## Citation
+
+If you find our code useful, please consider citing our work:
+
+```bibtex
+@article{li2026unified,
+  title={Unified representation learning for spatial multi-omics},
+  author={Li, Haoxuan and Wan, Sijie and Zhang, Hongyu and Wang, Zheng and Zeng, Yuansong},
+  journal={Bioinformatics},
+  volume={42},
+  number={9},
+  pages={btag629},
+  year={2026},
+  publisher={Oxford University Press}
+}
+```
